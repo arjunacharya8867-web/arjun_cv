@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjun Acharya | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-light: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: var(--white);
+            display: flex;
+            flex-wrap: wrap;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Left Column: Sidebar */
+        .sidebar {
+            flex: 1 1 300px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 40px 30px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid var(--accent-color);
+            margin: 0 auto 20px;
+            display: block;
+            object-fit: cover;
+        }
+
+        .sidebar h1 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sidebar-section {
+            margin-top: 40px;
+        }
+
+        .sidebar-section h3 {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-size: 18px;
+            text-transform: uppercase;
+        }
+
+        .contact-link {
+            display: block;
+            color: #bdc3c7;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .contact-link i {
+            margin-right: 10px;
+            color: var(--accent-color);
+        }
+
+        .list-unstyled {
+            list-style: none;
+        }
+
+        .list-unstyled li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        /* Right Column: Main Content */
+        .main-content {
+            flex: 2 1 600px;
+            padding: 50px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 22px;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .objective-text {
+            font-style: italic;
+            color: #555;
+        }
+
+        .edu-item {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .edu-item h4 {
+            font-size: 18px;
+            color: var(--accent-color);
+        }
+
+        .edu-date {
+            font-weight: bold;
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-tag {
+            background: #e1f0fa;
+            color: var(--accent-color);
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 0;
+                border-radius: 0;
+            }
+            .main-content {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+        <img src="https://via.placeholder.com/180" alt="Arjun Acharya" class="profile-img">
+        <h1>Arjun Acharya</h1>
+        <p style="text-align: center; color: #bdc3c7;">Engineering Student</p>
+
+        <div class="sidebar-section">
+            <h3>Contact</h3>
+            <a href="tel:+918867211141" class="contact-link"><i class="fas fa-phone"></i> +91 8867211141</a>
+            <a href="mailto:arjunacharya8867@gmail.com" class="contact-link"><i class="fas fa-envelope"></i> arjunacharya8867@gmail.com</a>
+            <a href="#" class="contact-link"><i class="fab fa-linkedin"></i> Arjun acharya</a>
+        </div>
+
+        <div class="sidebar-section">
+            <h3>Languages</h3>
+            <ul class="list-unstyled">
+                <li>English</li>
+                <li>Kannada</li>
+                <li>Tulu</li>
+                <li>Hindi</li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        
+        <section>
+            <h2>Career Objective</h2>
+            <p class="objective-text">
+                First-year engineering student with foundational skills in Python and web development, complemented by talent in videography and photography, aspiring to contribute creatively and technically while enhancing professional expertise.
+            </p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="edu-item">
+                <h4>BTech Information Science and Technology</h4>
+                <p>St Aloysious Deemed to be University</p>
+                <p class="edu-date">2025 - 2029</p>
+                <p><strong>CGPA:</strong> 8 / 10</p>
+            </div>
+            <div class="edu-item">
+                <h4>2nd PUC</h4>
+                <p>St. Aloysious Pu College</p>
+                <p class="edu-date">2023 - 2025</p>
+                <p><strong>Grades:</strong> 83.83%</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical & Professional Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">C++</div>
+                <div class="skill-tag">Web Development</div>
+                <div class="skill-tag">Videography</div>
+                <div class="skill-tag">Time Management</div>
+                <div class="skill-tag">Discipline</div>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
